@@ -1,0 +1,9 @@
+/* style.css */
+.inline-numeric-input .form-group {
+    display: flex;
+    align-items: center;
+}
+
+.inline-numeric-input .form-group label {
+    margin-right: 10px;
+}
